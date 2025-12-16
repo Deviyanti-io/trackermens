@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MyTracker - Period</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: #f06292;
+      color: #d63384;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 40px;
+      background: #f06292;
+    }
+    header h1 {
+      margin: 0;
+      color: #fff;
+      font-size: 24px;
+    }
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #fff;
+      font-weight: bold;
+    }
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      background: #f8bbd0;
+      padding: 50px;
+      min-height: 80vh;
+    }
+    .left {
+      width: 45%;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      padding-top: 20px;
+    }
+    .left h2 {
+      font-size: 56px;
+      margin-bottom: 10px;
+      color: #c2185b;
+    }
+    .left p {
+      font-size: 18px;
+      line-height: 1.6;
+      color: #880e4f;
+      font-weight: bold;
+    }
+    .left a {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 6px 12px;
+      background: #d63384;
+      color: #fff;
+      border-radius: 20px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 13px;
+      max-width: 120px;
+      text-align: center;
+    }
+    .right {
+      width: 45%;
+      text-align: center;
+    }
+    .right img {
+      max-width: 100%;
+      height: auto;
+    }
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+      }
+      .left, .right {
+        width: 100%;
+        text-align: center;
+        padding-top: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>MyTracker</h1>
+    <nav>
+      <a href="cover.html">Home</a>
+      <a href="daftar.php">Daftar</a>
+      <a href="halamanberanda.html">Welcome</a>
+      <a href="depan.html">Menu</a>
+      <a href="wawasan.html">Siklus</a>
+    </nav>
+  </header>
+  <div class="container">
+    <div class="left">
+      <h2>PERIOD</h2>
+      <p>
+        Catat dan lacak siklus menstruasimu dengan mudah.
+        MyTracker membantumu mencatat tanggal menstruasi,
+        melihat riwayat siklus, dan memantau pola setiap bulan. 
+        sederhana, aman dan praktis untuk membantumu lebih mengenali
+        tubuh dan menjaga keseimbangan rutinitas bulananmu.
+      </p>
+      <a href="daftar.php">DAFTAR</a>
+    </div>
+    <div class="right">
+      <img src="asset/calendar.png" alt="Period Illustration">
+    </div>
+  </div>
+</body>
+</html>

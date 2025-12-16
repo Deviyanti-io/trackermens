@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Beranda MyTracker</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #fff0f5;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 40px;
+      background: #f06292;
+    }
+    header h1 {
+      margin: 0;
+      color: #fff;
+      font-size: 24px;
+    }
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #fff;
+      font-weight: bold;
+    }
+    .content {
+      margin: 2rem auto;
+      background: white;
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(214, 51, 108, 0.2);
+      max-width: 600px;
+      text-align: center;
+    }
+    h2 {
+      color: #d6336c;
+    }
+    .info {
+      font-size: 1.1rem;
+      margin-top: 1rem;
+    }
+    button {
+      margin-top: 2rem;
+      padding: 10px 20px;
+      font-size: 1rem;
+      background-color: #d6336c;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+    button:hover {
+      background-color: #a02a55;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>MyTracker</h1>
+    <nav>
+      <a href="cover.html">Home</a>
+      <a href="daftar.html">Daftar</a>
+      <a href="halamanberanda.html">Welcome</a>
+      <a href="depan.html">Menu</a>
+      <a href="wawasan.html">Siklus</a>
+    </nav>
+  </header>
+
+  <div class="content">
+    <h2>Selamat datang, <span id="nama"></span>!</h2>
+    <div class="info">
+      <p>Tubuhmu adalah sahabatmu. Di sini, kamu bisa melacak siklusmu, memahami suasana hati, dan merawat dirimu dengan penuh kasih.</p>
+    </div>
+    <button onclick="window.location.href='depan.html'">Selanjutnya</button>
+  </div>
+
+  <script>
+    const nama = localStorage.getItem("namaPengguna") || "Pengguna";
+    document.getElementById("nama").textContent = nama;
+  </script>
+</body>
+</html>

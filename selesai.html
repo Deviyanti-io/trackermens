@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Selesai - MyCycle</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #fff0f5;
+      margin: 0;
+      padding: 0;
+      color: #d6336c;
+    }
+
+    header {
+      background-color: #f06292;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 40px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 24px;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+    }
+
+    .content {
+      height: calc(100vh - 100px);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+    }
+
+    h2 {
+      font-size: 2.2rem;
+      margin-bottom: 15px;
+    }
+
+    p {
+      font-size: 1.2rem;
+      margin-bottom: 30px;
+    }
+
+    a.button {
+      background-color: #d6336c;
+      color: white;
+      padding: 12px 28px;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+      transition: background-color 0.3s ease;
+    }
+
+    a.button:hover {
+      background-color: #b52b59;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>MyTracker</h1>
+    <nav>
+      <a href="cover.html">Home</a>
+      <a href="daftar.html">Daftar</a> 
+      <a href="halamanberanda.html">Welcome</a>
+      <a href="depan.html">Menu</a>
+      <a href="wawasan.html">Siklus</a>
+    </nav>
+  </header>
+
+  <div class="content">
+    <h2>Terima Kasih, <span id="nama"></span>!</h2>
+    <p>Catatan siklus menstruasimu telah selesai dicatat.</p>
+    <a href="cover.html" class="button">Kembali ke Halaman Depan</a>
+  </div>
+
+  <script>
+    const nama = localStorage.getItem("namaPengguna") || "Pengguna";
+    document.getElementById("nama").textContent = nama;
+  </script>
+
+</body>
+</html>
